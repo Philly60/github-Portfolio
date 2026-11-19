@@ -4,7 +4,7 @@
 
 - <b>Car parts sales website</b>
   - [Webiste](https://github.com/Philly60/CollegeLasalleTest)
-- <b>Tik Tac toe game</b>
+- <b>Tic Tac toe game</b>
   - [Game](https://github.com/Philly60/Python_Project)
 - <b>Restaurant website</b>
   - [IntelliG](https://github.com/Philly60/JavaProjct)
