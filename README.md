@@ -9,6 +9,6 @@
 - <b>Restaurant website</b>
   - [IntelliG](https://github.com/Philly60/JavaProjct)
 - <b>PC part sales application</b>
-  - [Java)](https://github.com/q2q1/RigReady)
+  - [Java](https://github.com/q2q1/RigReady)
 - <b>Java calculator</b>
   - [IntelliG](https://github.com/Philly60/Java-Calc)
